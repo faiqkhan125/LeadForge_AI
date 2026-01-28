@@ -1,0 +1,7 @@
+{
+  "name": "LeadForge AI",
+  "description": "A high-performance lead generation SaaS platform that utilizes OpenStreetMap and public web crawling to identify and verify B2B leads worldwide.",
+  "requestFramePermissions": [
+    "geolocation"
+  ]
+}
